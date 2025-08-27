@@ -38,7 +38,7 @@ import vercelLogo from './assets/tech_logo/vercel.png';
 // import githubdetLogo from './assets/work_logo/github_det.png';
 import swiggy from './assets/work_logo/swiggy.png';
 import ecommerce from './assets/work_logo/ecommerce.png';
-import todo from './assets/work_logo/todo.png';
+import quickchat from './assets/work_logo/quickchat.png'
 // import csprepLogo from './assets/work_logo/cs_prep.png';
 
 
@@ -197,13 +197,13 @@ export const SkillsInfo = [
     },
     {
       id: 2,
-      title: "TODO App",
+      title: "Chat App",
       description:
-        "Built a clean, responsive TODO application using React.js that supports adding, completing, and deleting tasks. Implemented icon-based action buttons for intuitive UX, local state management for fast interactions, and responsive styling for mobile and desktop. Focused on accessible controls, smooth animations, and a minimal, user-friendly interface.",
-      image: todo,
-      tags: ["React JS","HTML", "CSS", "JavaScript"],
-      github: "https://github.com/Ajay-4482/Assignments/tree/main/react-todo-app",
-      // webapp: "https://movie-recommendation-app-jet.vercel.app/",
+        "A real-time chat app built using MongoDB, Express.js, React, and Node.js with Socket.IO for instant messaging. Features include user authentication (JWT & cookies), secure login/logout, one-to-one messaging, and a responsive UI",
+      image: quickchat,
+      tags: ["React JS", "Node.js", "MongoDB", "Express", "API", "HTML", "CSS", "JavaScript"],
+      github: "https://github.com/Ajay-4482/Chat-App-MERN-Frontend",
+      webapp: "https://quick-chat-ruby.vercel.app",
     },
     // {
     //   id: 3,
